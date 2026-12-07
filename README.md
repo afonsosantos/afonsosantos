@@ -43,9 +43,8 @@ I build Django and Wagtail apps, run them on Kubernetes and Proxmox, and write t
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Debugging factory-floor Android terminals from my desk with ADB, scrcpy and Claude](https://afonsosantos.me/blog/remote-debugging-factory-floor-android-terminals-adb-scrcpy-claude/) · Dec 2026 
-- [PyCon Portugal 2026: Aveiro, Ovos Moles and much Python](https://afonsosantos.me/blog/pycon-portugal-2026-aveiro-ovos-moles-and-much-python/) · Sep 2026 
-- [My Peugeot e-208&#39;s AC Charging Died Overnight: Chasing Down an OBC Failure](https://afonsosantos.me/blog/my-peugeot-e-208s-ac-charging-died-overnight-chasing-down-an-obc-failure/) · Aug 2026 
-<!-- BLOG-POST-LIST:END -->
+- [Debugging factory-floor Android terminals from my desk with ADB, scrcpy and Claude](https://afonsosantos.me/blog/remote-debugging-factory-floor-android-terminals-adb-scrcpy-claude/) · Dec 2026
+- [PyCon Portugal 2026: Aveiro, Ovos Moles and much Python](https://afonsosantos.me/blog/pycon-portugal-2026-aveiro-ovos-moles-and-much-python/) · Sep 2026
+- [My Peugeot e-208&#39;s AC Charging Died Overnight: Chasing Down an OBC Failure](https://afonsosantos.me/blog/my-peugeot-e-208s-ac-charging-died-overnight-chasing-down-an-obc-failure/) · Aug 2026<!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts](https://afonsosantos.me/blog/)
