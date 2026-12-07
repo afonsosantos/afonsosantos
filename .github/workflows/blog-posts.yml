@@ -17,6 +17,8 @@ jobs:
         with:
           feed_list: "https://afonsosantos.me/blog/feed/"
           max_post_count: 3
-          template: "- [$title]($url) · $date $newline"
+          # Leading newline: the action writes the list right after the START
+          # marker, and a list item on the comment's line renders as raw HTML.
+          template: "$newline- [$title]($url) · $date"
           date_format: "mmm yyyy"
           commit_message: "Update latest blog posts"
