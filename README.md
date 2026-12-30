@@ -43,8 +43,8 @@ I build Django and Wagtail apps, run them on Kubernetes and Proxmox, and write t
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [An €11 board made my 2020 Peugeot feel new](https://afonsosantos.me/blog/rooting-peugeot-e-208-nac-android-auto-fullscreen/) · Dec 2026
 - [The DjangoCon Europe intranet that isn’t written in Django](https://afonsosantos.me/blog/djangocon-europe-intranet-fastapi-svelte-sqlite/) · Dec 2026
-- [Everyone is building. Who is it for?](https://afonsosantos.me/blog/everyone-is-building-who-is-it-for/) · Dec 2026
-- [Debugging factory-floor Android terminals from my desk with ADB, scrcpy and Claude](https://afonsosantos.me/blog/remote-debugging-factory-floor-android-terminals-adb-scrcpy-claude/) · Dec 2026<!-- BLOG-POST-LIST:END -->
+- [Everyone is building. Who is it for?](https://afonsosantos.me/blog/everyone-is-building-who-is-it-for/) · Dec 2026<!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts](https://afonsosantos.me/blog/)
